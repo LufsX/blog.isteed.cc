@@ -1,0 +1,7 @@
+/post/about /about/ 301
+/post/about/ /about/ 301
+/post/friend-links-application /friend-links-application/ 301
+/post/friend-links-application/ /friend-links-application/ 301
+/musicunlock /um/ 301
+/musicunlock/ /um/ 301
+/posts/* /post/:splat 301
